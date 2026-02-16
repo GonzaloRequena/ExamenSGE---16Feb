@@ -5,7 +5,7 @@ class Database:
 
     def __init__(self, db_name: str = "biblioteca.db") -> None:
         self.db_name = db_name
-        # Se creará la BD si no existe [cite: 47]
+        # Se creará la BD si no existe
         if not os.path.exists(self.db_name):
             self.inicializar_tablas()
 
